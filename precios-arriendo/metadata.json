@@ -1,0 +1,50 @@
+{
+ "slug": "precios-arriendo",
+ "title_es": "Precios del arriendo por barrio",
+ "title_en": "Rent prices by neighborhood in Bogotá, Medellín, Cali and Barranquilla",
+ "desc_es": "Arriendo mediano pedido y cuartiles por barrio, con cantidad de avisos, medido cada noche. Cobertura: ciudad, barrio. Fuente: Avisos recopilados por Aptología.",
+ "url": "https://www.aptologia.com/precios-de-arriendo/bogota",
+ "links": [
+  "https://www.aptologia.com/precios-de-arriendo/bogota",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "barrio",
+  "avisos",
+  "mediana",
+  "p25",
+  "p75"
+ ],
+ "temporal": "2026-08-04/2026-11-22",
+ "spatial": "Bogotá (y cada ciudad en su propia URL), Colombia",
+ "citation": "Aptología (2026). Precios del arriendo por barrio [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/precios-de-arriendo/bogota. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "bogota.csv",
+   "source": "https://www.aptologia.com/precios-de-arriendo/bogota/datos.csv",
+   "rows": 435,
+   "header": ""
+  },
+  {
+   "name": "medellin.csv",
+   "source": "https://www.aptologia.com/precios-de-arriendo/medellin/datos.csv",
+   "rows": 247,
+   "header": ""
+  },
+  {
+   "name": "cali.csv",
+   "source": "https://www.aptologia.com/precios-de-arriendo/cali/datos.csv",
+   "rows": 94,
+   "header": ""
+  },
+  {
+   "name": "barranquilla.csv",
+   "source": "https://www.aptologia.com/precios-de-arriendo/barranquilla/datos.csv",
+   "rows": 75,
+   "header": ""
+  }
+ ],
+ "nfiles": 4,
+ "nrows": 851
+}

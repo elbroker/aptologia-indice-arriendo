@@ -1,0 +1,288 @@
+{
+ "slug": "precio-justo",
+ "title_es": "Precio justo: venta por m² por barrio",
+ "title_en": "Fair-price reference: asking sale price per m² by neighborhood in Colombia",
+ "desc_es": "Precio de venta por m² (cuartiles y mediana) por barrio, tipo de inmueble, habitaciones y estrato: la base de la calculadora de precio justo. Cobertura: ciudad, barrio. Fuente: Avisos recopilados por Aptología.",
+ "url": "https://www.aptologia.com/cuanto-cobrar-de-arriendo",
+ "links": [
+  "https://www.aptologia.com/cuanto-cobrar-de-arriendo",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "ciudad",
+  "barrio",
+  "tipo",
+  "habitaciones",
+  "estrato",
+  "venta_m2_p25",
+  "venta_m2_mediana",
+  "venta_m2_p75",
+  "avisos"
+ ],
+ "temporal": "2026-11-13",
+ "spatial": "Colombia",
+ "citation": "Aptología (2026). Precio justo: venta por m² por barrio [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/cuanto-cobrar-de-arriendo. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "medellin.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/medellin",
+   "rows": 1527,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "bogota.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/bogota",
+   "rows": 3755,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "envigado.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/envigado",
+   "rows": 476,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "barranquilla.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/barranquilla",
+   "rows": 606,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "rionegro.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/rionegro",
+   "rows": 220,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "cali.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/cali",
+   "rows": 1008,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "sabaneta.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/sabaneta",
+   "rows": 230,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "pereira.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/pereira",
+   "rows": 514,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "cartagena.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/cartagena",
+   "rows": 498,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "bello.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/bello",
+   "rows": 198,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "chia.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/chia",
+   "rows": 330,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "santa-marta.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/santa-marta",
+   "rows": 342,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "bucaramanga.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/bucaramanga",
+   "rows": 267,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "itagui.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/itagui",
+   "rows": 128,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "cucuta.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/cucuta",
+   "rows": 172,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "cajica.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/cajica",
+   "rows": 182,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "armenia.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/armenia",
+   "rows": 394,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "manizales.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/manizales",
+   "rows": 485,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "el-retiro.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/el-retiro",
+   "rows": 114,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "la-estrella.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/la-estrella",
+   "rows": 70,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "floridablanca.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/floridablanca",
+   "rows": 108,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "jamundi.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/jamundi",
+   "rows": 130,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "zipaquira.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/zipaquira",
+   "rows": 93,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "soacha.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/soacha",
+   "rows": 77,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "ibague.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/ibague",
+   "rows": 170,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "madrid.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/madrid",
+   "rows": 56,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "la-ceja.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/la-ceja",
+   "rows": 60,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "dosquebradas.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/dosquebradas",
+   "rows": 190,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "puerto-colombia.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/puerto-colombia",
+   "rows": 59,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "la-calera.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/la-calera",
+   "rows": 77,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "marinilla.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/marinilla",
+   "rows": 24,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "monteria.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/monteria",
+   "rows": 111,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "palmira.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/palmira",
+   "rows": 86,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "mosquera.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/mosquera",
+   "rows": 111,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "el-carmen-de-viboral.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/el-carmen-de-viboral",
+   "rows": 31,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "piedecuesta.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/piedecuesta",
+   "rows": 50,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "neiva.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/neiva",
+   "rows": 53,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "yumbo.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/yumbo",
+   "rows": 38,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "girardot.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/girardot",
+   "rows": 72,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "tocancipa.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/tocancipa",
+   "rows": 27,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "copacabana.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/copacabana",
+   "rows": 13,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "villavicencio.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/villavicencio",
+   "rows": 108,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  },
+  {
+   "name": "sopo.csv",
+   "source": "https://www.aptologia.com/datos/csv/precio-justo/sopo",
+   "rows": 38,
+   "header": "﻿ciudad,barrio,tipo,habitaciones,estrato,venta_m2_p25,venta_m2_mediana,venta_m2_p75,avisos"
+  }
+ ],
+ "nfiles": 43,
+ "nrows": 13298
+}

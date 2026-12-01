@@ -1,0 +1,306 @@
+{
+ "slug": "indice-arriendo",
+ "title_es": "Índice Aptología de arriendo",
+ "title_en": "Aptología Rent Index for Colombia: monthly and weekly median asking rent by city and neighborhood",
+ "desc_es": "Arriendo mediano pedido y por m², mes a mes y semana a semana, para Colombia, cada ciudad y cada barrio, con un índice a mezcla constante. Cobertura: país, ciudad, barrio. Fuente: Avisos recopilados por Aptología.",
+ "url": "https://www.aptologia.com/indice-arriendo",
+ "links": [
+  "https://www.aptologia.com/indice-arriendo",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "lugar",
+  "ciudad",
+  "periodo",
+  "tipo_periodo",
+  "segmento",
+  "avisos",
+  "mediana_arriendo",
+  "mediana_m2",
+  "indice_m2_mezcla_constante"
+ ],
+ "temporal": "2026-10-10/2026-11-13",
+ "spatial": "Colombia",
+ "citation": "Aptología (2026). Índice Aptología de arriendo [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/indice-arriendo. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "colombia.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/colombia",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "ciudades.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/ciudades",
+   "rows": 914,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "medellin.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/medellin",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "bogota.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/bogota",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "envigado.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/envigado",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "barranquilla.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/barranquilla",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "rionegro.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/rionegro",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "sabaneta.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/sabaneta",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "cali.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/cali",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "cartagena.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/cartagena",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "pereira.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/pereira",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "bello.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/bello",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "chia.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/chia",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "santa-marta.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/santa-marta",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "itagui.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/itagui",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "el-retiro.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/el-retiro",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "bucaramanga.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/bucaramanga",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "cajica.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/cajica",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "armenia.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/armenia",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "manizales.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/manizales",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "la-estrella.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/la-estrella",
+   "rows": 19,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "la-ceja.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/la-ceja",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "floridablanca.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/floridablanca",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "cucuta.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/cucuta",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "puerto-colombia.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/puerto-colombia",
+   "rows": 18,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "la-calera.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/la-calera",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "monteria.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/monteria",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "madrid.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/madrid",
+   "rows": 14,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "dosquebradas.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/dosquebradas",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "marinilla.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/marinilla",
+   "rows": 19,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "mosquera.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/mosquera",
+   "rows": 17,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "piedecuesta.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/piedecuesta",
+   "rows": 19,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "el-carmen-de-viboral.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/el-carmen-de-viboral",
+   "rows": 17,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "palmira.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/palmira",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "cota.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/cota",
+   "rows": 17,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "sopo.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/sopo",
+   "rows": 18,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "villavicencio.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/villavicencio",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "tocancipa.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/tocancipa",
+   "rows": 17,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "copacabana.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/copacabana",
+   "rows": 18,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "guarne.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/guarne",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "girardot.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/girardot",
+   "rows": 19,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "giron.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/giron",
+   "rows": 16,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "yumbo.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/yumbo",
+   "rows": 15,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "tunja.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/tunja",
+   "rows": 18,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "apartado.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/apartado",
+   "rows": 20,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  },
+  {
+   "name": "neiva.csv",
+   "source": "https://www.aptologia.com/indice-arriendo/csv/neiva",
+   "rows": 18,
+   "header": "lugar,ciudad,periodo,tipo_periodo,segmento,avisos,mediana_arriendo,mediana_m2,indice_m2_mezcla_constante"
+  }
+ ],
+ "nfiles": 46,
+ "nrows": 1773
+}
